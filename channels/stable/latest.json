@@ -1,11 +1,11 @@
 {
   "version": "0.2.6",
-  "notes": "升级时显示下载量、进度条和当前步骤。保存稿件后自动备份并打开新版。",
-  "pub_date": "2026-12-09T11:35:41.545Z",
+  "notes": "GitHub 更新可自动在系统代理和直连之间选择可用线路。升级时继续显示实际进度和当前步骤。",
+  "pub_date": "2026-12-09T13:11:47.7743815Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Grant-leo/novel-flow-release/releases/download/v0.2.6/NovelFlow_Trial_0.2.6_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWZicUo3SFgyazNoSmZKU1ludTB0V2ZuNmxnL0J4aTBiaW1URlFwL0E1eDZCS3JjZmxzUElqSkNHZ3p5cUJVaU1aS1Z3TDJjcCtxQnZ0K3dWVHg3d0ZXODFBWEFHMHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2MTQxCWZpbGU6Tm92ZWxGbG93IFRyaWFsXzAuMi42X3g2NC1zZXR1cC5leGUKQUE1K21IOTI2Z05NaDhZdWJXdUNEL0JMWFdkNnpXdFhUZ2loejUvWHpnaWlLOE42dTRtSHpZRmpnQ255T3FpTnZBWWZCZjJtek5wZjUwd2NVWGEyQUE9PQo="
+      "url": "https://github.com/Grant-leo/novel-flow-release/releases/download/v0.2.6/NovelFlow_Trial_0.2.6_AutoRoute_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWZicUo3SFgya3pGM2tndlg4T2JQWDluaWhSY3FkTHdjQnMzMVZUeDBpR3VkQ3FMcTRQVE1BWGp0NFlVUzJudU92dXBsOEhaMGV1cXdKbHYrTWsybWI1d1MrdEpWWEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIxOTA4CWZpbGU6Tm92ZWxGbG93IFRyaWFsXzAuMi42X3g2NC1zZXR1cC5leGUKVEUwUVlvSkYvRFJjN2UrNGNNQTU2V2k1M2tBaE12MVRLVW5EMDNrMGRmVjFwc3FCMk1tRHRMZ242T2JkeHRxMWdmWUw1YU5tS3k5RExDR1BqWFM0Qmc9PQo="
     }
   }
 }
