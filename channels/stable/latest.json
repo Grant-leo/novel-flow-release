@@ -1,11 +1,11 @@
 {
-  "version": "0.2.6",
-  "notes": "GitHub 更新可自动在系统代理和直连之间选择可用线路。升级时继续显示实际进度和当前步骤。",
-  "pub_date": "2026-12-09T13:11:47.7743815Z",
+  "version": "0.2.7",
+  "notes": "## NovelFlow 0.2.7\n\n- AI 写作技能改为后台准备。技能文件暂时被占用期间，可以打开作品、编辑并保存正文。\n- 写作助手新增「让助手修复」。它会在本机复查文件、补齐缺失的内置技能，并恢复有有效保存记录的中断写入。\n- 更新了写作助手的任务进度与详情体验，并修复部分长篇巡航接续问题。\n\n## 从 0.2.6 升级\n\n- 能打开软件时，在「关于与更新」点击「更新并重启」。软件会下载并验证安装包，保存当前作品后自动重开。\n- 如果 0.2.6 一直停在「正在准备 AI 写作技能」，先关闭 NovelFlow，再下载本页的 Windows x64 安装包并运行，覆盖安装到原位置。打开 0.2.7 后，原作品、机器码和激活状态会继续使用。",
+  "pub_date": "2026-12-11T03:57:16.181Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Grant-leo/novel-flow-release/releases/download/v0.2.6/NovelFlow_Trial_0.2.6_AutoRoute_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWZicUo3SFgya3pGM2tndlg4T2JQWDluaWhSY3FkTHdjQnMzMVZUeDBpR3VkQ3FMcTRQVE1BWGp0NFlVUzJudU92dXBsOEhaMGV1cXdKbHYrTWsybWI1d1MrdEpWWEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIxOTA4CWZpbGU6Tm92ZWxGbG93IFRyaWFsXzAuMi42X3g2NC1zZXR1cC5leGUKVEUwUVlvSkYvRFJjN2UrNGNNQTU2V2k1M2tBaE12MVRLVW5EMDNrMGRmVjFwc3FCMk1tRHRMZ242T2JkeHRxMWdmWUw1YU5tS3k5RExDR1BqWFM0Qmc9PQo="
+      "url": "https://github.com/Grant-leo/novel-flow-release/releases/download/v0.2.7/NovelFlow_Trial_0.2.7_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWZicUo3SFgyazUyVWNlZWJQcllKSjM2ZWRCbC9LUXBMYzZHUEs3K1h0WFk4ZSs0THY2Zk1TR1VqQVZ6dWxOSzZHVVhFODdoUlljdmphRkFDaExLWE1oVDVqTWl1aEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYxMTc3CWZpbGU6Tm92ZWxGbG93IFRyaWFsXzAuMi43X3g2NC1zZXR1cC5leGUKeGhNcC9ERHRKOHVkT25mT2t4NGdHeFg3QnZ1STZVYmZ3NnRpdU9mckE4QlVicWFJZTFlSncycU5ud3Awb1Rad0QrbitoYW9xQitEQjBGVEoveG4wQWc9PQo="
     }
   }
 }
