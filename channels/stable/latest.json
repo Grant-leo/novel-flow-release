@@ -1,11 +1,11 @@
 {
-  "version": "0.2.8",
-  "notes": "## NovelFlow 0.2.8\n\n- 修复部分 DeepSeek 中转配置下，章节在读取资料前就提示模型输入预算不可用的问题。\n- 单章和多章续写接入当前对话，避免重复提交。恢复任务时保留已经收到的回复和审校进度。\n- 按已确认的细纲续写时，新视角人物可以先出场，无需提前手填人物卡。正文略短时优先在现场补写，保留原结尾并重新审校。\n- 写作助手收起内部命令和工具返回值，保留写作进度、保存结果和需要你确认的选择。\n- 启动时可从现有原稿补齐缺失的检索索引和图谱状态。遇到无法安全修复的数据会保护原库，提供稿件恢复选项。\n- 在「设置 → 界面与外观」中调整缩放，支持 Ctrl 加滚轮和 Ctrl + 0。开书共创面板适配窄窗口。\n- 首次使用自动选择应用数据目录。在「设置 → 稿件保存」中迁移作品数据。校验通过后切换位置并保留原文件。外置磁盘断开时可重新定位原库。\n- 增加正文补气工作流和文风提炼工具。补气结果可对照原稿，由作者决定是否采用。",
-  "pub_date": "2026-12-12T13:48:12.188Z",
+  "version": "0.2.9",
+  "notes": "## NovelFlow 0.2.9 · 写作工作台与专业模式\n\n- 书架、章节目录和写作页的常用操作重新分组。小窗口展开写作助手后也能点到书卡。点击保存状态可以查看稿件位置和正文副本。\n- 写作助手用简短的中文提示说明进度、失败原因和接下来的操作。展开结果可以看原文和修改建议。\n- 专业模式优化了技能卡、人物选择、资料引用和记忆来源。初次打开自定义工作流时减少了重复保存，历史记录仍可回看。\n- 改进了长时间生成时的进度判断、空白会话读取和选区润色。故事地图与三维图谱改为按需加载。\n\n### 如何更新\n\n请先保存正在编辑的作品。打开「设置」中的「关于与更新」，检查更新，选择「更新并重启」。重启后可在同一处确认版本。\n\nWindows 64 位用户也可下载安装包覆盖升级。请保留原来的作品目录和本机授权文件。遇到问题，可通过软件内的「问题反馈」发送说明和截图。",
+  "pub_date": "2026-12-13T06:34:19.640Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Grant-leo/novel-flow-release/releases/download/v0.2.8/NovelFlow_Trial_0.2.8_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWZicUo3SFgya3lMelh5cE91SU43OFNoTU5xU3BrTCtRd25PWUZ6WDVJSXAvejhlWHB4TFNiTjd6UGs1cGhoeC9Ma1FrWjVmRGlrQVl4UTlNZGpKMlp6NnVWNElFcHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgzMjUxCWZpbGU6Tm92ZWxGbG93IFRyaWFsXzAuMi44X3g2NC1zZXR1cC5leGUKQjV0MHZnQlFjT1M4TDI4NjJvUkdKTHZaVFVrclZTZDNIZ1N2c3Q4amliL0NQV0lhelpkbldxSE5SQ0tuenY0M1dFaWwyK3BiWDF0UkJtQXdSbkVnQlE9PQo="
+      "url": "https://github.com/Grant-leo/novel-flow-release/releases/download/v0.2.9/NovelFlow_Trial_0.2.9_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWZicUo3SFgyazdmM1hBWlRvY0ZCeDkrZWpzOUN1TlZpY0RTdFphN0p5UDlZaFVCbzc3UWJ0WmlCQTZWRkwzdm8xZTIzUnlkU3ZlWDd2eUlDamlkenk5eDFzK2Rpb2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQxODg5CWZpbGU6Tm92ZWxGbG93IFRyaWFsXzAuMi45X3g2NC1zZXR1cC5leGUKdW52ZGQxaTBJYUIzV2FyU213a3BPOHlZdWt4WDRDclh5WHdLYy9LY0NyQ215YTRUMjNVK0JMa0RBYlk3S0FlK1RWVHV5Ky81UW1jRkhmb1pBUGNjRGc9PQo="
     }
   }
 }
