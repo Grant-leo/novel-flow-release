@@ -1,11 +1,11 @@
 {
-  "version": "0.2.9",
-  "notes": "书架和写作页更清晰，展开助手也能点到书籍。改稿建议更易读，专业模式下可查看技能详情和资料来源。",
-  "pub_date": "2026-12-13T06:34:19.640Z",
+  "version": "0.2.10",
+  "notes": "修复快速切章丢字和撤销串章，补齐细纲列表与章号，修复工作流写回和地图预设地点检查。改进资料检索及小窗口导航。",
+  "pub_date": "2026-12-15T10:38:02.337Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Grant-leo/novel-flow-release/releases/download/v0.2.9/NovelFlow_Trial_0.2.9_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWZicUo3SFgyazdmM1hBWlRvY0ZCeDkrZWpzOUN1TlZpY0RTdFphN0p5UDlZaFVCbzc3UWJ0WmlCQTZWRkwzdm8xZTIzUnlkU3ZlWDd2eUlDamlkenk5eDFzK2Rpb2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQxODg5CWZpbGU6Tm92ZWxGbG93IFRyaWFsXzAuMi45X3g2NC1zZXR1cC5leGUKdW52ZGQxaTBJYUIzV2FyU213a3BPOHlZdWt4WDRDclh5WHdLYy9LY0NyQ215YTRUMjNVK0JMa0RBYlk3S0FlK1RWVHV5Ky81UW1jRkhmb1pBUGNjRGc9PQo="
+      "url": "https://github.com/Grant-leo/novel-flow-release/releases/download/v0.2.10/NovelFlow_Trial_0.2.10_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWZicUo3SFgyazNXcm0xQUVubzBPYnR2MjdFNi9ZaklGTjBGYW8vcW1lNUtZbjJnU1ZiMk5LY2UzMk1qYkkraFpFaWJWeVFjUEZsT0thWUhUclY5T2dCeDhQazN0NGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMxMDY0CWZpbGU6Tm92ZWxGbG93IFRyaWFsXzAuMi4xMF94NjQtc2V0dXAuZXhlCnlVTVZhSmcxN3JOdnZibDd4dHJUVVUvd3ovdjJJbkdkUGE1eThKQURkWFpTZUEzbnV5aWdZSFIxdDJMcjZGc3ZsUFVSY09zT0pRekxvekIwYmluWUR3PT0K"
     }
   }
 }
